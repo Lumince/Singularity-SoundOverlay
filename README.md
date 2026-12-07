@@ -13,7 +13,7 @@ boot chime (`res/raw/startup_sound.wav` inside `framework-res.apk`).
 
 1. Drop your desired sound file in as
    `app/src/main/res/raw/startup_sound.wav`.
-2. Android Studio → Generate Singed Apk → debug variant
+2. Android Studio → Generate Signed Apk → debug variant
 3. Output lands at `app/debug/StartupSoundOverlay.apk`
 
 ## Testing (no hard reboot required)
